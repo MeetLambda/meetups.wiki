@@ -4,3 +4,4 @@ Here we will try to write down notes on what happened during the meetups.
 
 - 2020
   - January 25: [[meetup 0.0.1]]
+  - February 15: [[meetup 0.0.2]]
