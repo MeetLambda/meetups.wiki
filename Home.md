@@ -9,3 +9,5 @@ Here we will try to write down notes on what happened during the meetups.
   - March 14: [[meetup 0.0.3a]]
   - March 21: [[meetup 0.0.3b]]
   - March 28: [[meetup 0.0.4]]
+  - April 4: [[meetup 0.0.4a]]
+  - April 11 [[meetup 0.0.4b]]
