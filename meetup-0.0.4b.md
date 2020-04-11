@@ -79,7 +79,7 @@ makeUser u p = UserConstructor <$> validateUsername u
 
 
 
-If the validation is successful we have
+If the validation is successful we have the following printed to the console output:
 
 ```
 pure (Username: "username", Password: "password123")
@@ -90,7 +90,7 @@ pure (Username: "username", Password: "password123")
 otherwise we have the errors, chained:
 
 ```
--- invalid (["Non alphanum char present","Value too short"])
+invalid (["Non alphanum char present","Value too short"])
 ```
 
 
