@@ -15,7 +15,7 @@ myFunction <$> (liftedParameter1) <*> (liftedParameter2) <*> (liftedParameter3)
 ```
 
 * every parameter of the function is "lifted" (= made more generic, that means wrapped in a context) 
-* with  map (<$>) and apply (<*>)  we "lift" the  function itself
+* with  map (`<$>`) and apply (`<*>`)  we "lift" the  function itself
 * the final result is "lifted"  (it is in the same type of context)
 
 
@@ -37,16 +37,16 @@ requireAlphaNum' :: String -> Either Error String
 However doing applicative validation only on Either does not allows us to chain the errors, so we use a particular type called **V**, that does exactly that, it chains the errors.  So:
 
 * our context is a "validation context"
-* NOTE: the context is the same for every validation ( `V`), but every validation function returns a specific type (`V String`, `V Int`, ...), and the final result of the validation will be `V User`
+* the context is the same for every validation ( `V`), but every validation function returns a specific type (`V String`, `V Int`, ...), and the final result of the validation will be `V User`
 
 
 
-V requires a Monoid, that is something appendable, to chain errors so we create a transformation function to put errors in an Array:
+V requires a Semigroup data structure, that is something appendable, to chain errors so we create a transformation function to put errors in an Array:
 
 ```
 mapError :: (Either String String) -> (Either (Array String) String)
 ```
-
+NOTE: there is also a variant of V that requires a Semiring, instead of a Semigroup (it allows more complex validations).
 
 
 ... and then we can lift our parameters!  (V is also the name of the type constructor) 
