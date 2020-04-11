@@ -5,7 +5,7 @@ This time, we spent a bit of time talking about Docker and purescript containers
 After that, we continued our first steps: records, pattern matching, FFI... Go check the [results](https://github.com/MeetLambda/purescript_first_steps)!
 
 In this session we saw  that:
-* in Purescript you can define row types (also called records), that are the corrispective of the Javascript objects. In fact the syntax to create one is the same.
+* in Purescript you can define row types (also called records), that are the corresponding of the Javascript objects. In fact the syntax to create one is the same.
 
   In order to define a row type you can use the constructor syntax:
   ```
