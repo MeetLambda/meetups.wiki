@@ -1,0 +1,1 @@
+In this meetup we continued reading "Finding Success and Failure"
