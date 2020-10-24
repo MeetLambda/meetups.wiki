@@ -1,0 +1,1 @@
+Today we finished looking to [2048](https://github.com/MeetLambda/2048) and started improving it.
