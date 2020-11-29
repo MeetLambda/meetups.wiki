@@ -1,0 +1,1 @@
+Today we solved a bunch of [2048](https://github.com/MeetLambda/2048) bugs related to Windows and [added some buttons](https://github.com/MeetLambda/2048/commit/c162abdd1473129d276fd6bf4b13aae8e9009305) for mobile players.
