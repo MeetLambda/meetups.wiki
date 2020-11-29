@@ -20,3 +20,4 @@ Here we will try to write down notes on what happened during the meetups.
   - May 30: [[meetup 0.0.7]]
   - Oct 4: [[meetup 0.1.1]]
   - Oct 18: [[meetup 0.1.2]]
+  - Nov 29: [[meetup-0.1.5]]
